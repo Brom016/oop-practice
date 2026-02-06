@@ -26,4 +26,8 @@ $banana->get_details(); // Output: Name: Banana. Color: Yellow.
 // instanceof keyword to check if an object belongs to a specific class:
 $apple = new Fruit();
 var_dump($apple instanceof Fruit);
+
+
 ?>
+<br>
+<a href="ConstrucMethod.php">Next Page</a>
